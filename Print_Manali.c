@@ -1,13 +1,13 @@
 #include <stdio.h>
 
-void saymanali() 
+void sayBye() 
 {
-    printf("I am Manali.\n");
+    printf("Bye Bye.\n");
 }
 
 int main()
 {
-    saymanali();
+    sayBye();
     
     return 0;
 }
