@@ -6,7 +6,7 @@ int main()
     printf("Enter the length:");
     scanf("%d",&length);
     int result=area(length);
-    printf("The area is %d",result);
+    printf("The area of square is %d",result);
     return 0;
 }
 int area(int length){
