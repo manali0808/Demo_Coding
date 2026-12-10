@@ -4,7 +4,9 @@
 void checkEvenOdd(int num);
 
 int main() {
-    int number = 15;
+    int number;
+    printf("Enter the number you want to ckeck:");
+    scanf("%d",&number);
 
     // Function call
     checkEvenOdd(number);
