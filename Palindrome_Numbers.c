@@ -17,11 +17,11 @@ int main()
     }
     if(og==rev)
     {
-        printf("The Nubmer is Palindrome.");
+        printf("The given Nubmer is Palindrome.");
     }
     else
     {
-        printf("The Number is not Palindrome.");
+        printf("The given Number is not Palindrome.");
     }
     return 0;
 }
