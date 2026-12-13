@@ -13,6 +13,6 @@ int main()
     else if(a<=40 && a>=59)
         printf("You Got D Grade.");
     else
-        printf("You are fail in exam.\nBetter Luck next time..!");
+        printf("You are failed in your exam.\nBetter Luck next time..!");
     return 0;
 }
