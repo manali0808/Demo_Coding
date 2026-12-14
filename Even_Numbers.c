@@ -2,7 +2,7 @@
 int main()
 {
     int n;
-    printf("Enter where you want to stop:\n");
+    printf("Enter the number where you want to stop:\n");
     scanf("%d",&n);
 for(int i=0;i<=n;i=i+2)
 {
