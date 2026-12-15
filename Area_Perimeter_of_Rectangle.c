@@ -6,9 +6,9 @@ int main()
     scanf("%d%d",&l,&b);
     //Perimeter of Rectangle.
     perimeter=(2*(l+b));
-    printf("The Perimeter of Rectangle is:%d",perimeter);
+    printf("The Perimeter of a Rectangle is:%d",perimeter);
     //Area of Rectengle.
     area=(l*b);
-    printf("The Area of Rectangle is:%d",area);
+    printf("The Area of a Rectangle is:%d",area);
     return 0;
 }
