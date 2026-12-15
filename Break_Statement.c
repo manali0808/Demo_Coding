@@ -8,6 +8,6 @@ int main()
         if(i==6)
         break;
     }
-    printf("Loop ended.");
+    printf("Loop is ended.");
     return 0;
 }
