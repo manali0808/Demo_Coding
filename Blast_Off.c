@@ -10,7 +10,7 @@ int main() {
 void countdown(int n) {
     // 1. BASE CASE: Stop when n reaches 0
     if (n == 0) {
-        printf("Blast off!\n");
+        printf("Blast off!!\n");
         return; // Stops the function from calling itself again
     }
 
