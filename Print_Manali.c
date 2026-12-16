@@ -2,7 +2,7 @@
 
 void sayBye() 
 {
-    printf("Bye Manali.\n");
+    printf("Bye Manali..\n");
 }
 
 int main()
