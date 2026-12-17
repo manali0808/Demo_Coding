@@ -5,7 +5,7 @@ int main()
     printf("Enter the number:");
    if(scanf("%d",&num)!=1)
    {
-    printf("Invalid input");
+    printf("Invalid input..!");
     return 1;
    }
     og=num;
