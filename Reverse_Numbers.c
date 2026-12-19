@@ -2,7 +2,7 @@
 int main()
 {
     int i=1,n;
-    printf("Enter the number:");
+    printf("Enter the number: ");
     scanf("%d",&n);
     while(i<=n)
     {
