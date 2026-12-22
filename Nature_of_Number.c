@@ -6,7 +6,7 @@ int main()
     scanf("%d",&n);
     if(n>0)
     {
-    printf("The Number id Positive.\n");
+    printf("The Number is Positive.\n");
     if(n%2==0)
     {
         printf("The Number is Even.\n");
