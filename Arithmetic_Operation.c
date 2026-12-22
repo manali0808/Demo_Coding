@@ -2,7 +2,7 @@
 int main()
 {
     int a,b;
-    printf("Enter the Values of a&b:");
+    printf("Enter the Values of a & b:");
     scanf("%d%d",&a,&b);
     printf("%d+%d=%d\n",a,b,a+b);
     printf("%d-%d=%d\n",a,b,a-b);
