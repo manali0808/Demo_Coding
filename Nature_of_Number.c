@@ -13,7 +13,7 @@ int main()
     }
     else
     {
-        printf("The Number id Odd.\n");
+        printf("The Number is Odd.\n");
     }
     }
 else if(n<0)
@@ -25,7 +25,7 @@ else if(n<0)
     }
     else
     {
-        printf("The Number id Odd.\n");
+        printf("The Number is Odd.\n");
     }
 }
 else
