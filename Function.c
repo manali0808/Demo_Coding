@@ -3,7 +3,7 @@
 void printHello();
 int main()
 {
-    //Function Call.
+//Function Call.
     printHello();
     return 0;
 }
