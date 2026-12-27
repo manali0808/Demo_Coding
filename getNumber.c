@@ -4,7 +4,7 @@ int main()
 {
     int number;
     number=getNumber();
-    printf("You Entered:%d",number);
+    printf("Your Number is:%d",number);
     return 0;
 }
 int getNumber()
