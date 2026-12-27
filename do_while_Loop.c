@@ -6,6 +6,6 @@ int main()
         printf("%d\n",i);
         i++;
     }
-    while(i<=7);
+    while(i<=10);
     return 0;
 }
