@@ -6,31 +6,31 @@ int main()
     scanf("%d",&n);
     if(n>0)
     {
-    printf("The Number id Positive.\n");
+    printf("The Number is Positive..\n");
     if(n%2==0)
     {
-        printf("The Number is Even.\n");
+        printf("The Number is Even..\n");
     }
     else
     {
-        printf("The Number id Odd.\n");
+        printf("The Number is Odd..\n");
     }
     }
 else if(n<0)
 {
-    printf("The Number is Negative.");
+    printf("The Number is Negative..");
     if(n%2==0)
     {
-        printf("The Number is Even.\n");
+        printf("The Number is Even..\n");
     }
     else
     {
-        printf("The Number id Odd.\n");
+        printf("The Number is Odd.\n");
     }
 }
 else
 {
-    printf("The Number is Zero.");
+    printf("The Number is Zero..");
 }
 return 0;
 }

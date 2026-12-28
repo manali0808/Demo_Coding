@@ -5,7 +5,7 @@ void bonjour();
 int main()
 {
     int ch;
-printf("Enter Nationality\n(Enetr 'i'if indian & 'f' if french):");
+printf("Enter Nationality (Enetr 'i'if indian & 'f' if french):");
 scanf("%c",&ch);
 if(ch=='i')
 {

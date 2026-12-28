@@ -8,7 +8,7 @@ int main()
         scanf("%d",&num);
         if(num%2!=0)
         {
-            printf("Oops..!The number is odd.");
+            printf("Oops..!The number is odd!!.");
             break;
         }
         else

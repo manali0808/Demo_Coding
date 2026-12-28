@@ -2,7 +2,7 @@
 int main()
 {
     int num;
-    printf("Enter the number(1-7):");
+    printf("Enter the number between 1 to 7:");
     scanf("%d",&num);
     switch(num)
     {

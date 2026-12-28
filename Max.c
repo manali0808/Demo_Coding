@@ -7,7 +7,7 @@ int main()
         if(arr[i]>max){
             max=arr[i];
         }
-        printf("The maximum number is %d\n",max);
+        printf("The maximum number is %d.\n",max);
     }
     return 0;
 }
