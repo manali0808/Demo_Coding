@@ -3,8 +3,8 @@ int main()
 {
     int max,min;
     int arr[5];
+    printf("Enter the elements:");
     for(int i=0;i<5;i++){
-        printf("Enter the elements:");
         scanf("%d",&arr[i]);
     }
     max=arr[0];
