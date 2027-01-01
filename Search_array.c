@@ -7,7 +7,7 @@ int main()
     printf("Enter the %d number:",i+1);
     scanf("%d",&arr[i]);
     }
-    printf("Enter any number to search: ");
+    printf("Enter any number to search:");
     scanf("%d",&n);
     for(i=0;i<5;i++){
         if(arr[i]==n){
